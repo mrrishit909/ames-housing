@@ -1,0 +1,37 @@
+{
+  "sales": 2930,
+  "kept": 2925,
+  "removed": [
+    {
+      "Gr Liv Area": 5642,
+      "SalePrice": 160000,
+      "Sale Condition": "Partial"
+    },
+    {
+      "Gr Liv Area": 4476,
+      "SalePrice": 745000,
+      "Sale Condition": "Abnorml"
+    },
+    {
+      "Gr Liv Area": 4316,
+      "SalePrice": 755000,
+      "Sale Condition": "Normal"
+    },
+    {
+      "Gr Liv Area": 5095,
+      "SalePrice": 183850,
+      "Sale Condition": "Partial"
+    },
+    {
+      "Gr Liv Area": 4676,
+      "SalePrice": 184750,
+      "Sale Condition": "Partial"
+    }
+  ],
+  "median_price": 160000.0,
+  "mean_price": 180411.5747008547,
+  "naive_missing_cells": 15749,
+  "real_missing_cells": 719,
+  "pool_na": 2917,
+  "veneer_none": 1752
+}
