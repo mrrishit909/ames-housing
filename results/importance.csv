@@ -1,0 +1,31 @@
+,rmse_increase
+Total SF,0.0891
+Overall Qual,0.0464
+Neighborhood,0.0256
+Overall Cond,0.0151
+Age at sale,0.012
+Gr Liv Area,0.009
+Lot Area (log),0.0083
+Kitchen Qual,0.0054
+Bsmt Full Bath,0.0046
+Years since remodel,0.004
+Central Air,0.0034
+Year Built,0.0034
+Heating QC,0.0032
+Garage Area,0.003
+Year Remod/Add,0.0024
+Bsmt Qual,0.0023
+Lot Frontage,0.0018
+Garage Qual,0.0018
+Wood Deck SF,0.0015
+Garage Cars,0.0014
+Total Bsmt SF,0.0012
+Exter Qual,0.0011
+Full Bath,0.0009
+Fireplaces,0.0006
+Mas Vnr Area,0.0003
+Half Bath,0.0003
+TotRms AbvGrd,0.0002
+Pool QC,0.0
+Fireplace Qu,-0.0006
+Open Porch SF,-0.0009
